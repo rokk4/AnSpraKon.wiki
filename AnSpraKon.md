@@ -1,18 +1,22 @@
-AnSpraKon
+# AnSpraKon
 Reads 7-Segment Displays with OpenCV and SSOCR, than speak the output with nanoTTS.
 
-AnSpraKon is developed by AG Koch -Semiconductor Photonics at Philipps-Universität Marburg.
+AnSpraKon is developed by [AG Koch -Semiconductor Photonics](https://www.uni-marburg.de/en/fb13/semiconductor-photonics) at [Philipps-Universität Marburg](https://www.uni-marburg.de).
+You can find more Information about the project [here](ansprakonwebsiuni).
 
-AnSpraKon is thought to be used with SBC's.
+AnSpraKon is thought to be used with an SBC, which is combined with speaker and webcam and than fitted onto the 7-segment display device with an device specific, 3D Printed case and fitting.
 
 The provided ArchARM image is an usable example for the RPi 1 Modell A+.
+# Install
 
-Dependencies
-Python3
-OpenCV 3
-SSOCR
-nano-tts
-Usage
+# Dependencies
+* Python3
+* OpenCV 3
+* [SSOCR](https://github.com/auerswal/ssocr)
+* [nano-tts](https://github.com/gmn/nanotts)
+
+# Usage
+```
 usage: ansprakon.py [-h] [-b] [-m] [-f] [-r] [-g GPIOPIN] [-c CAM]
                     [-s <0.2-5.0>] [-p <0.5-2.0>] [-v <0.0-5.0>]
                     [-l {en-US,en-GB,de-DE,es-ES,fr-FR,it-IT}]
@@ -45,3 +49,4 @@ optional arguments:
                         min. bufferlength and min. result count to be the
                         finalresult
   --version             show program's version number and exit
+```
